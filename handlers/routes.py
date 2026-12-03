@@ -28,14 +28,6 @@ WELCOME_TEXT = (
 )
 
 
-
-
-
-
-
-
-
-
 def main_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(
         inline_keyboard=[
